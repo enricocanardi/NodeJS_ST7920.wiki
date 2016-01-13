@@ -25,7 +25,7 @@ Welcome to the NodeJS_ST7920 wiki!
 
 [printText(x, y, text)](#printText) : Print text
 
-[loadGIF(fileName)] : Print GIF image
+[loadGIF(fileName)](#loadGIF) : Print GIF image
 
 ### Field Detail
 <a name="__RW">**__RW**</a>
