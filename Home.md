@@ -28,59 +28,55 @@ printText(x, y, text) : Print text
 loadGIF(fileName) : Print GIF image
 
 ### Field Detail
-<a name="__RW">__RW</a>
-* WRITE: write mode enabled
-* READ: read mode enabled
+<a name="__RW">**__RW**</a>
+* **WRITE**: write mode enabled
+* **READ**: read mode enabled
 
-<a name="__RS">__RS</a>
-* INSTRUCTIONS: the next code is an instruction
-* DATA: the next code is a data
+<a name="__RS">**__RS**</a>
+* **INSTRUCTIONS**: the next code is an instruction
+* **DATA**: the next code is a data
 
-<a name="__IBASIC">__IBASIC</a>
-* DISPLAY_CLEAR: Fill DDRAM with "20H" and set DDRAM address counter (AC) to "00H". 
-* RETURN_HOME: Set DDRAM address counter (AC) to "00H", and put cursor to origin; the content of DDRAM are not changed.
-* ENTRY_MODE: Set cursor position and display shift when doing write or read operation.
-* DISPLAY_CONTROL: Enable/disable display, cursor and cursor blink.
-* CD_SHIFT_CONTROL: Cursor position and display shift control; the content of DDRAM are not changed.
-* FUNCTION_SET: Basic function, see [__OPTIONS](#__OPTIONS).
-* CGRAM_ADDRESS: Set CGRAM address to address counter (AC).
-* DDRAM_ADDRESS: Set DDRAM address to address counter (AC).
-
-<a name="__IEXT">__IEXT</a>
-* STANDBY: Enter standby mode, any other instruction can terminate.
-* VERT_SCROLL: Enable vertical scroll position.
-* REVERSE: Select 1 out of 4 line (in DDRAM) and decide whether to reverse the display by toggling this instruction.
-* SCROLL_ADDRESS: Set the address of vertical scroll.
-* GDRAM_ADDRESS: Set GDRAM address to address counter (AC).
-};
+<a name="__IBASIC">****__IBASIC****</a>
+* **DISPLAY_CLEAR**: Fill DDRAM with "20H" and set DDRAM address counter (AC) to "00H". 
+* **RETURN_HOME**: Set DDRAM address counter (AC) to "00H", and put cursor to origin; the content of DDRAM are not changed.
+* **ENTRY_MODE**: Set cursor position and display shift when doing write or read operation.
+* **DISPLAY_CONTROL**: Enable/disable display, cursor and cursor blink.
+* **CD_SHIFT_CONTROL**: Cursor position and display shift control; the content of DDRAM are not changed.
+* **FUNCTION_SET**: Basic function, see [__OPTIONS](#__OPTIONS).
+* **CGRAM_ADDRESS**: Set CGRAM address to address counter (AC).
+* **DDRAM_ADDRESS**: Set DDRAM address to address counter (AC).
 
 <a name="__IEXT">__IEXT</a>
-* DISPLAY_CLEAR: 0x01
+* **STANDBY**: Enter standby mode, any other instruction can terminate.
+* **VERT_SCROLL**: Enable vertical scroll position.
+* **REVERSE**: Select 1 out of 4 line (in DDRAM) and decide whether to reverse the display by toggling this instruction.
+* **SCROLL_ADDRESS**: Set the address of vertical scroll.
+* **GDRAM_ADDRESS**: Set GDRAM address to address counter (AC).
 
-<a name="__OPTIONS">__OPTIONS</a>
-* DIR_RIGHT: 0x02,
-* BLINK_ON: 0x01,
-* CURSOR_ON: 0x02,
-* DISPLAY_ON: 0x04,
-* MOVE_CUR_LEFT: 0x00,
-* MOVE_CUR_RIGHT: 0x04,
-* MOVE_DISPLAY_LEFT: 0x08,
-* MOVE_DISPLAY_RIGHT: 0x0C,
-* MODE_8BIT: 0x10,
-* MODE_4BIT: 0x00,
-* EXTENDED_INSTRUCTIONS: 0x04,
-* BASIC_INSTRUCTIONS: 0x00,
-* VSCROLL: 0x01,
-* CGRAM: 0x00,
-* REVERSE_ROW1: 0x00,
-* REVERSE_ROW2: 0x01,
-* REVERSE_ROW3: 0x02,
-* REVERSE_ROW4: 0x03,
-* GFX_ON: 0x02,
-* GFX_OFF: 0x00
+<a name="__OPTIONS">**__OPTIONS**</a>
+* **DIR_RIGHT**: 0x02,
+* **BLINK_ON**: 0x01,
+* **CURSOR_ON**: 0x02,
+* **DISPLAY_ON**: 0x04,
+* **MOVE_CUR_LEFT**: 0x00,
+* **MOVE_CUR_RIGHT**: 0x04,
+* **MOVE_DISPLAY_LEFT**: 0x08,
+* **MOVE_DISPLAY_RIGHT**: 0x0C,
+* **MODE_8BIT**: 0x10,
+* **MODE_4BIT**: 0x00,
+* **EXTENDED_INSTRUCTIONS**: 0x04,
+* **BASIC_INSTRUCTIONS**: 0x00,
+* **VSCROLL**: 0x01,
+* **CGRAM**: 0x00,
+* **REVERSE_ROW1**: 0x00,
+* **REVERSE_ROW2**: 0x01,
+* **REVERSE_ROW3**: 0x02,
+* **REVERSE_ROW4**: 0x03,
+* **GFX_ON**: 0x02,
+* **GFX_OFF**: 0x00
 
-<a name="__TEXT_ROWS">__TEXT_ROWS</a>
-* 0x00, // first row
-* 0x10, // second row
-* 0x08, // third row
-* 0x18 // forth row
+<a name="__TEXT_ROWS">**__TEXT_ROWS**</a>
+* **0x00**, // first row
+* **0x10**, // second row
+* **0x08**, // third row
+* **0x18** // forth row
