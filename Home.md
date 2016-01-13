@@ -98,11 +98,13 @@ var lcd = new ST7920({
 To be called before to print test. Emits ([events](https://www.npmjs.com/package/events)) "initText" at the end of the process.
 
 <a name="initGFX">**initGFX()**</a>
+To be called before graphical operations. Emits ([events](https://www.npmjs.com/package/events)) "initGFX" at the end of the process.
 
 <a name="clearGFX">**clearGFX(pattern)**</a>
+Fills the display with _pattern_ (0x00 to 0xFF)
 
 <a name="printText">**printText(x, y, text)**</a>
-Basic print text function x is the column, y the row and text is the text to be printed.
+Basic print text function _x_ is the column, _y_ the row and _text_ is the text to be printed.
 
 ```
 lcd.on('initText',function() {
@@ -115,3 +117,4 @@ lcd.initText();
 ```
 
 <a name="loadGIF">**loadGIF(fileName)**</a>
+Print the _filename_ GIF to the display. Actually the origin is fixed to 0,0.
