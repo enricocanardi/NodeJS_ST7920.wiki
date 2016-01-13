@@ -14,7 +14,7 @@ Welcome to the NodeJS_ST7920 wiki!
 [__TEXT_ROWS](#__TEXT_ROWS) : Row addresses
 
 ### Constructor Summary
-ST7920(config) : Creates an instance of the ST7920 driver
+[ST7920(config)](#ST7920_1) : Creates an instance of the ST7920 driver
 
 ### Method Summary
 initText() : Initialize the display in text mode
@@ -46,7 +46,7 @@ loadGIF(fileName) : Print GIF image
 * **CGRAM_ADDRESS**: Set CGRAM address to address counter (AC).
 * **DDRAM_ADDRESS**: Set DDRAM address to address counter (AC).
 
-<a name="__IEXT">__IEXT</a>
+<a name="__IEXT">**__IEXT**</a>
 * **STANDBY**: Enter standby mode, any other instruction can terminate.
 * **VERT_SCROLL**: Enable vertical scroll position.
 * **REVERSE**: Select 1 out of 4 line (in DDRAM) and decide whether to reverse the display by toggling this instruction.
@@ -80,3 +80,26 @@ loadGIF(fileName) : Print GIF image
 * **0x10**, // second row
 * **0x08**, // third row
 * **0x18** // forth row
+
+### Constructor Detail
+<a name="ST7920_1">**ST7920(config)**</a>
+
+```
+var lcd = new ST7920({
+  sclk: 15, // the controller sclk (clock) pin, "E" on Digole 12864ZW 
+  sid: 14, // the controller sid (data) pin, "R/W" on Digole 12864ZW
+  rst: 18 // the controller reset pin, "RST" on Digole 12864ZW
+});
+```
+
+### Method Detail
+
+<a name="initText">**initText()**</a>
+
+<a name="initGFX">**initGFX()**</a>
+
+<a name="clearGFX">**clearGFX(pattern)**</a>
+
+<a name="printText">**printText(x, y, text)**</a>
+
+<a name="loadGIF">**loadGIF(fileName)**</a>
