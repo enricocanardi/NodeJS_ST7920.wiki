@@ -17,15 +17,15 @@ Welcome to the NodeJS_ST7920 wiki!
 [ST7920(config)](#ST7920_1) : Creates an instance of the ST7920 driver
 
 ### Method Summary
-initText() : Initialize the display in text mode
+[initText()](#initText) : Initialize the display in text mode
 
-initGFX() : Initialize the display in graphic mode
+[initGFX()](#initGFX) : Initialize the display in graphic mode
 
-clearGFX(pattern) : Clears the display in graphic mode
+[clearGFX(pattern)](#clearGFX) : Clears the display in graphic mode
 
-printText(x, y, text) : Print text
+[printText(x, y, text)](#printText) : Print text
 
-loadGIF(fileName) : Print GIF image
+[loadGIF(fileName)] : Print GIF image
 
 ### Field Detail
 <a name="__RW">**__RW**</a>
