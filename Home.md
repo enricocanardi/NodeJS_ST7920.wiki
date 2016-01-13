@@ -95,11 +95,23 @@ var lcd = new ST7920({
 ### Method Detail
 
 <a name="initText">**initText()**</a>
+To be called before to print test. Emits ([events](https://www.npmjs.com/package/events)) "initText" at the end of the process.
 
 <a name="initGFX">**initGFX()**</a>
 
 <a name="clearGFX">**clearGFX(pattern)**</a>
 
 <a name="printText">**printText(x, y, text)**</a>
+Basic print text function x is the column, y the row and text is the text to be printed.
+
+```
+lcd.on('initText',function() {
+  lcd.printText(0, 0, "First Row");
+  lcd.printText(1, 1, "Second Row");
+  lcd.printText(2, 2, "Third Row");
+  lcd.printText(3, 3, "Fourth Row");
+});
+lcd.initText();
+```
 
 <a name="loadGIF">**loadGIF(fileName)**</a>
